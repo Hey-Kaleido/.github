@@ -19,13 +19,13 @@ Kaleido lives at the top of your screen. Say what you need and it gets done, onc
 
 ## What it does
 
-| | |
+| Piece | What you get |
 | --- | --- |
 | **Ask** | By voice or keyboard, in English or Spanish. Events, reminders and notes wait for your yes. |
 | **Your day** | Meetings, reminders and the button to join, in one look. |
 | **Your music** | The same controls for Apple Music, Spotify or a video in the browser. |
 | **Your focus** | A timer for one thing, and a mosaic of what you finished this week. |
-| **Your agents** | Claude Code, Codex, Cursor, Antigravity and OpenCode ask here before they act. |
+| **Your agents** | Claude Code, Codex, Cursor, Antigravity and OpenCode report here, and tell you when they need an answer. |
 
 ## What we promise
 
